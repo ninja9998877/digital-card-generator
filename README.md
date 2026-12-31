@@ -116,7 +116,7 @@ digital-card-generator/
 
 ## 许可证
 
-MIT License
+本项目的原创代码和文档采用 [MITNC 1.0](LICENSE)。
 
 ## 联系方式
 

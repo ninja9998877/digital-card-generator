@@ -18,7 +18,7 @@
     "url": "https://github.com/yourusername/digital-card-generator"
   },
   "author": "Digital Card Generator Team",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
